@@ -1,1 +1,1 @@
-<img src="https://github.com/snehaattikeri/snehaatttikeri/blob/main/exp1photo.jpg"/>
+<img src="https://github.com/snehaattikeri/snehaatttikeri/blob/main/exp1photo.jpg" height=200px width=300px>
